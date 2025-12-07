@@ -64,6 +64,7 @@ import androidx.compose.ui.res.painterResource
 
 // --- Constante și Enum-uri ---
 
+
 val TRAIL_DIFFICULTY_LIST = listOf("Ușor", "Mediu", "Dificil", "Extrem")
 val TRAIL_DURATION_LIST = listOf("1-2 ore", "2-4 ore", "4-8 ore", "Peste 8 ore")
 val DAY_NIGHT_LIST = listOf("Zi", "Noapte", "Mixt")
